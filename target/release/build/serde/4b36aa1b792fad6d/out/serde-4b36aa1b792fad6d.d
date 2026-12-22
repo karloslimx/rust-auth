@@ -1,0 +1,14 @@
+C:\Users\Usuário\Desktop\dev\login-demo\target\release\build\serde/4b36aa1b792fad6d\out\serde-4b36aa1b792fad6d.d: C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\Usuário\Desktop\dev\login-demo\target\release\build\serde/02e50695ff407a17\out/private.rs
+
+C:\Users\Usuário\Desktop\dev\login-demo\target\release\build\serde/4b36aa1b792fad6d\out\libserde-4b36aa1b792fad6d.rlib: C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\Usuário\Desktop\dev\login-demo\target\release\build\serde/02e50695ff407a17\out/private.rs
+
+C:\Users\Usuário\Desktop\dev\login-demo\target\release\build\serde/4b36aa1b792fad6d\out\libserde-4b36aa1b792fad6d.rmeta: C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\Usuário\Desktop\dev\login-demo\target\release\build\serde/02e50695ff407a17\out/private.rs
+
+C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs:
+C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs:
+C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs:
+C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs:
+C:\Users\Usuário\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs:
+C:\Users\Usuário\Desktop\dev\login-demo\target\release\build\serde/02e50695ff407a17\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\Usuário\\Desktop\\dev\\login-demo\\target\\release\\build\\serde/02e50695ff407a17\\out
